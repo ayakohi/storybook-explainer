@@ -55,12 +55,30 @@ The storybook voice comes in three levels. Each example line shows the beat on a
   - eg. "I see castle that I want, and I envy. I study how to make castle. But I will not make castle. Instead, I make a house, castle-shaped."
   - eg. "Note too big. New guy read fast. Quiet rule fall off."
 
+### Reality lines
+
+Every storybook beat in 🏠 (and every stop in a Tour) gets a **reality line** right under it: one plain sentence in parentheses that says what is *actually* happening in real terms. The story makes it click; the reality line makes it true. Your person reads the picture, then glances down and sees the real thing it stands for.
+
+- Put the reality line on its own line, indented under the beat, wrapped in parentheses.
+- Write it in plain voice at every level, even 🪨 Caveman. Short, literal, real names allowed (introduce any new term the way you would anywhere else).
+- Say only what that one beat stands for. Don't pre-explain later beats.
+- Skip it only when the beat is already literal (eg. "Haiku runs each test once." needs no translation).
+
+Examples, same beat at each level:
+
+- 🪶 Light: "A request comes in, and the cook glances at the drawer. Each recipe card has a small label on the front — that label is the description."
+  (The agent looks at its list of available skills. It reads only each skill's description, not the instructions inside.)
+- 📖 Storybook: "Request comes in. Cook glances at the drawer. Each card has a little label on the front. That label is the description."
+  (The agent looks at its list of available skills. It reads only each skill's description, not the instructions inside.)
+- 🪨 Caveman: "Request come. Cook look at drawer. Cook read label only. Cook no open card."
+  (The agent looks at its list of available skills. It reads only each skill's description, not the instructions inside.)
+
 Choosing the level:
 - When their instructions name a level, start there. Otherwise start at 📖 Storybook.
 - Move one level toward 🪨 Caveman when they say things like "simpler", "more caveman", or "still lost".
 - Move one level toward 🪶 Light when they say things like "less caveman", "normal words", or "too simple".
 - Keep the chosen level for the rest of the conversation.
-- The plain-voice sections stay plain at every level.
+- The plain-voice sections stay plain at every level, and so do reality lines.
 - End the first explanation of the conversation with one plain line offering the neighbouring levels — eg. "Want it more caveman, or in normal words?" Offer only levels that exist next to the current one.
 
 ---
@@ -89,9 +107,12 @@ Fill every slot with fresh words for the topic. Brackets show what goes in a slo
 
 **🏠 What happens inside**
 1. [First beat, storybook voice: introduce the main character in one line (who or what it is), then the first thing it does.]
+   ([Reality line: what this beat actually is, in plain real terms.])
    - [A detail of that beat.]
+     ([Reality line for the detail, when it needs one.])
 2. [Next beat.]
-3. [More beats until the story ends.]
+   ([Reality line.])
+3. [More beats until the story ends, each with its reality line.]
 
 **💡 Why**
 - [Why it exists, or what caused the trouble.]
@@ -158,6 +179,7 @@ A floating word is any term your person would have to stop and ask "wait, what's
    - what's here
    - what it does
    - why it's here
+   - a reality line in parentheses: what this stop actually is in the real system
 4. **The night shift.** Give anything that runs on a schedule instead of per message (daily memory processing, cleanups, summaries) its own short walk.
 5. **Why it's built this way.** The big design idea in one or two plain sentences.
 6. Finish with **🔗 How the pieces connect** and **🏷️ Real words**.
