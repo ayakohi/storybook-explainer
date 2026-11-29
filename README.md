@@ -24,6 +24,11 @@ The story part comes in three levels:
 - 📖 **Storybook** (the default): very short sentences, little words dropped.
 - 🪨 **Caveman**: "I see castle that I want, and I envy."
 
+Whatever the level, every story step comes with a **reality line** underneath: one plain sentence in parentheses saying what's actually happening. So you get the picture *and* the real thing:
+
+> Request come. Cook look at drawer. Cook read label only. Cook no open card.
+> (The agent looks at its list of available skills. It reads only each skill's description, not the instructions inside.)
+
 Change levels mid-chat by saying "simpler" / "more caveman" or "less caveman" / "normal words". To always start at one level, add a line like `Storybook level: caveman` to your custom instructions.
 
 ## Credit
